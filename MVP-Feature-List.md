@@ -38,7 +38,7 @@
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-#8. Bonus Features
+# 8. Bonus Features
 * Randomizer 
 * Total games played
 * Likes/dislikes 
