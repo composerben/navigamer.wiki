@@ -2,8 +2,8 @@
 
 ## Users
 
-| Column name   |   data type   |    details    |
-| ------------- |:-------------:|:-------------:|
-|       id      | right foo     | right foo     |
-| left bar      | right bar     | right bar     |
-| left baz      | right baz     | right baz     |
+| Column name   |   data type   |    details        |
+| ------------- |:-------------:|:-----------------:|
+|       id      | int           | PK, not nullable  |
+| username      | string        | right bar         |
+| email         | string        | right baz         |
