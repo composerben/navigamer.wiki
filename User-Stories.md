@@ -38,5 +38,32 @@
 
 ### Create New Games
 * As a logged in user, I want to be able to add new games to site.
+
   * When I'm on the /add-game page:
-    * I can give up for now 
+    * I can create and submit a game 
+      * So that I can later write a review/add it to gameshelf
+
+### Viewing Games
+* As a logged in or logged out user, I want to be able to view a selection of the highest rated games. (Most recently added/reviewed)
+
+  * When I'm on the /games page:
+    * I can view the top ten upvoted games.
+      * So that I can read about the highest rated games on the site.
+
+* As a logged in or logged out user, I want to be able to view a specific game and its associated reviews and ratings.
+
+  * When I'm on the /games/:id page:
+    * I can view the game synopsis, as well as the associated reviews and ratings.
+      * So that I can read about the game and rate it myself if I so desire.
+
+### Updating Games
+* As a logged in user, I want to be able to edit my previous reviews and ratings by clicking an Edit button associated with the game anywhere that game appears.
+
+  * When I'm on the /games, /games/:id, or /users/:id/gameshelf pages:
+    * I can click "Edit" to make permanent changes to games I have reviewed.
+      * So that I can fix any errors I make in my game reviews.
+
+## Gameshelf
+
+### Create Gameshelf
+* 
