@@ -34,6 +34,7 @@
     * I can log out of my account and be redirected to a page displaying the most recently reviewed games.
       * So that I can easily log out to keep my information secure.
 
+
 ## Games
 
 ### Create New Games
@@ -41,7 +42,7 @@
 
   * When I'm on the /add-game page:
     * I can create and submit a game 
-      * So that I can later write a review/add it to gameshelf
+      * So that I can have a game that didn't exist on the site yet
 
 ### Viewing Games
 * As a logged in or logged out user, I want to be able to view a selection of the highest rated games. (Most recently added/reviewed)
@@ -56,14 +57,94 @@
     * I can view the game synopsis, as well as the associated reviews and ratings.
       * So that I can read about the game and rate it myself if I so desire.
 
-### Updating Games
-* As a logged in user, I want to be able to edit my previous reviews and ratings by clicking an Edit button associated with the game anywhere that game appears.
-
-  * When I'm on the /games, /games/:id, or /users/:id/gameshelf pages:
-    * I can click "Edit" to make permanent changes to games I have reviewed.
-      * So that I can fix any errors I make in my game reviews.
 
 ## Gameshelf
 
 ### Create Gameshelf
-* 
+* As a logged in user, I want to be able to create a gameshelf on my account.
+
+  * When I'm on the /add-gameshelf page:
+    * I can create a new collection of games
+      * So that I can organize the games that I like
+
+### Edit Gameshelf
+* As a logged in user, I want to be able to edit a gameshelf that I've created.
+
+  * When I'm on the /user/:id/gameshelf/:id page:
+    * I can click "Edit" to edit my gameshelf
+      * So that I can make changes to (add or remove games from) a gameshelf that I have previously created
+
+### Delete Gameshelf
+* As a logged in user, I want to be able to delete a gameshelf I've created.
+
+  * When I'm on the /user/:id page:
+    * I can click "Delete" to delete my gameshelf
+      * So that I can delete a gameshelf that I no longer want
+
+### View Gameshelf
+* As a logged in user, I want to be able to view any gameshelf
+* As a logged out user, I want to not be able to view any gameshelves
+
+
+## Reviews
+
+### Create Review
+* As a logged in user, I want to be able to write a review for any game
+  
+  * When I'm on the /games/:id page:
+    * I can click "Add Review" to write a review for the game
+      * So that I can review the game that I want to review
+
+  * When I'm on the /games/:id/add-review page:
+    * I can write a review and click "Submit Review" to submit a review for the game
+      * So that I can submit my review for the game that I want to review
+
+### Updating Game Reviews
+* As a logged in user, I want to be able to edit my previous reviews and ratings by clicking an Edit button associated with the game anywhere that game appears.
+
+  * When I'm on the /games/:id page:
+    * I can click "Edit Your Review" to make permanent changes to the game I have reviewed.
+      * So that I can fix any errors I make in my game reviews.
+
+### Deleting Game Reviews
+* As a logged in user, I want to be able to delete my previous reviews and ratings by clicking a Delete button associated with the game anywhere that game appears.
+
+  * When I'm on the /games/:id page:
+    * I can click "Delete Review" to delete the reviews of the games I have reviewed.
+      * So that I can delete my game reviews.
+
+
+## Status
+* As a logged in user, I want to be able to specify whether or not I've played a specific game
+
+  * When I'm on the /games/:id page:
+    * I can click "Have Played" to add this game to a list of games that I have played
+      * So that I can keep track of all the games I have played
+    * If I have clicked "Have Played", I can then click "Have Not Played" to remove the game from the list of games that I have played
+      * So that I can remove any games that I haven't actually played
+
+  * When I'm on the /user/:id/games-played page:
+    * I can see all the games I've played
+    * I can click on a game to go to its game page
+      * So that I can view the games I've played and their related pages
+
+
+## Bonus
+
+### Share Gameshelf
+* As a logged in user, I want to be able to share a gameshelf that I have created.
+
+  * When I'm on the /user/:id/gameshelf page:
+    * I can click on "Share Gameshelf" to get a pasteable link
+
+### Randomizer
+* As a logged in user, I want to be able to click on a link to send me to a random game's page
+
+### Likes/Dislike
+* As a logged in user, I want to be able to like and dislike games
+
+### Search
+* As a logged in or out user, I want to be able to search for games
+
+### Reality Check
+* As a logged in user, I want to be able to check if a game is real against the database
