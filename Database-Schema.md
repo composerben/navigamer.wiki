@@ -37,6 +37,8 @@
 |       id      | int           | PK, not null      |
 | gameId        | int           | not null, FK      |
 | platformId    | int           | not null, FK      |
+* gameId references games table
+* platformId references platforms table
 
 ## Reviews
 
