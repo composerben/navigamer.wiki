@@ -6,6 +6,7 @@
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
 | username      | string        | not null          |
+|hashedPassword | string        | not null          |
 | email         | string        | not null, unique  |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
@@ -17,12 +18,10 @@
 |       id      | int           | PK, not null      |
 | gameName      | string        | not null, unique  |
 | releaseDate   | datetime      | not null          |
-| platformsID   | boolean       | not null, FK      |
 | developer     | string        | not null          |
+| status        | boolean       | default: false    |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
-
-* ```platformsId``` references ```platforms``` table
 
 ## Platforms
 
@@ -63,7 +62,7 @@
 | userId        | int           | not null, FK      |
 * ```userId``` references ```users``` table
 
-## GameToGameshelf
+## GameToGameshelves
 
 | Column name   |   data type   |    details        |
 |:-------------:|:-------------:|:-----------------:|
