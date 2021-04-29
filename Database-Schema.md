@@ -22,7 +22,7 @@
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
 
-* platformsId references platforms table
+* ```platformsId``` references platforms table
 
 ## Platforms
 
