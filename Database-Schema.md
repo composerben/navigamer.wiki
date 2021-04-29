@@ -9,3 +9,67 @@
 | email         | string        | not null, unique  |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
+
+## Games
+
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+| gameName      | string        | not null, unique  |
+| releaseDate   | datetime      | not null          |
+| platformsID   | boolean       | not null, FK      |
+| developer     | string        | not null          |
+| created_at    | datetime      | not null          |
+| updated_at    | datetime      | not null          |
+
+* platformsId references platforms table
+
+## Platforms
+
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+| name          | string        | not null, unique  |
+
+## GameToPlatforms
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+| gameId        | int           | not null, FK      |
+| platformId    | int           | not null, FK      |
+
+## Reviews
+
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+| gameId        | int           | not null, FK      |
+| userId        | int           | not null, FK      |
+| rating        | int           | not null          |
+| review        | text          | not null          |
+| created_at    | datetime      | not null          |
+| updated_at    | datetime      | not null          |
+* gameId references games table
+* userId references users table
+
+## Gameshelves
+
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+| name          | string        | not null, unique  |
+| userId        | int           | not null, FK      |
+* userId references users table
+
+## GameToGameshelf
+
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+| gameshelfId   | string        | not null, FK      |
+| gameId        | string        | not null, FK      |
+* gameshelfId references gameshelves table
+* gameId references games table
+
+
+
