@@ -22,7 +22,7 @@
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
 
-* ```platformsId``` references platforms table
+* ```platformsId``` references ```platforms``` table
 
 ## Platforms
 
@@ -37,8 +37,8 @@
 |       id      | int           | PK, not null      |
 | gameId        | int           | not null, FK      |
 | platformId    | int           | not null, FK      |
-* gameId references games table
-* platformId references platforms table
+* ```gameId``` references ```games``` table
+* ```platformId``` references ```platforms``` table
 
 ## Reviews
 
@@ -51,8 +51,8 @@
 | review        | text          | not null          |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
-* gameId references games table
-* userId references users table
+* ```gameId``` references ```games``` table
+* ```userId``` references ```users``` table
 
 ## Gameshelves
 
@@ -61,7 +61,7 @@
 |       id      | int           | PK, not null      |
 | name          | string        | not null, unique  |
 | userId        | int           | not null, FK      |
-* userId references users table
+* ```userId``` references ```users``` table
 
 ## GameToGameshelf
 
@@ -70,8 +70,8 @@
 |       id      | int           | PK, not null      |
 | gameshelfId   | string        | not null, FK      |
 | gameId        | string        | not null, FK      |
-* gameshelfId references gameshelves table
-* gameId references games table
+* ```gameshelfId``` references ```gameshelves``` table
+* ```gameId``` references ```games``` table
 
 
 
