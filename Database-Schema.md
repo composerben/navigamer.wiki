@@ -20,6 +20,7 @@
 | releaseDate   | datetime      | not null          |
 | developer     | string        | not null          |
 | status        | boolean       | default: false    |
+| imgUrl        | string        | not null          |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
 
