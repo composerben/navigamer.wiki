@@ -4,7 +4,7 @@
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the /signup page:
+  * When I'm on the ```/signup``` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -14,7 +14,7 @@
 
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the /login page:
+  * When I'm on the ```/login``` page:
     * I would like to be able to enter my email and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the lob-up form.
       * So that I can seamlessly access the site's functionality
@@ -23,8 +23,8 @@
       * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
-* As an unregistered and unauthorized user, I would like an easy (but not too easy) to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the /signup or /login pages:
+* As an unregistered and unauthorized user, I would like an easy (but not too easy) to find and clear button on both the ```/signup``` and ```/login``` pages to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the ```/signup``` or ```/login``` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -40,20 +40,20 @@
 ### Create New Games
 * As a logged in user, I want to be able to add new games to site.
 
-  * When I'm on the /add-game page:
+  * When I'm on the ```/add-game``` page:
     * I can create and submit a game 
       * So that I can have a game that didn't exist on the site yet
 
 ### Viewing Games
 * As a logged in or logged out user, I want to be able to view a selection of the highest rated games. (Most recently added/reviewed)
 
-  * When I'm on the /games page:
+  * When I'm on the ```/games``` page:
     * I can view the top ten upvoted games.
       * So that I can read about the highest rated games on the site.
 
 * As a logged in or logged out user, I want to be able to view a specific game and its associated reviews and ratings.
 
-  * When I'm on the /games/:id page:
+  * When I'm on the ```/games/:id``` page:
     * I can view the game synopsis, as well as the associated reviews and ratings.
       * So that I can read about the game and rate it myself if I so desire.
 
@@ -63,14 +63,14 @@
 ### Create Gameshelf
 * As a logged in user, I want to be able to create a gameshelf on my account.
 
-  * When I'm on the /add-gameshelf page:
+  * When I'm on the ```/add-gameshelf``` page:
     * I can create a new collection of games
       * So that I can organize the games that I like
 
 ### Edit Gameshelf
 * As a logged in user, I want to be able to edit a gameshelf that I've created.
 
-  * When I'm on the /user/:id/gameshelf/:id page:
+  * When I'm on the ```/gameshelves/user/:id``` page:
     * I can click "Edit" to edit my gameshelf
       * So that I can make changes to (add or remove games from) a gameshelf that I have previously created
 
