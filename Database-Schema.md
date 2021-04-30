@@ -19,7 +19,7 @@
 | gameName      | string        | not null, unique  |
 | releaseDate   | datetime      | not null          |
 | developer     | string        | not null          |
-| status        | boolean       | default: false    |
+| status        | string        |                   |
 | imgUrl        | string        | not null          |
 | created_at    | datetime      | not null          |
 | updated_at    | datetime      | not null          |
