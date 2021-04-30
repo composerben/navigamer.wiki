@@ -68,8 +68,8 @@
 | Column name   |   data type   |    details        |
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
-| gameshelfId   | string        | not null, FK      |
-| gameId        | string        | not null, FK      |
+| gameshelfId   | int           | not null, FK      |
+| gameId        | int           | not null, FK      |
 * ```gameshelfId``` references ```gameshelves``` table
 * ```gameId``` references ```games``` table
 
