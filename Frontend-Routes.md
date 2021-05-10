@@ -14,21 +14,21 @@ This page displays a signup form.
 
 # ```/```
 ### Home page
-This page displays the ten most recently reviewed games. Will also display a nav bar with login/signup/logout buttons. Each game has a rating, picture, and a bit of the most recent review showing in a card.
+This page displays the ten most recently reviewed games. Will also display a nav bar with login/signup/logout buttons. Each game has a rating, picture, and the game name showing in the game's card.
 * ```GET /```
 
-# ```/add-games```
+# ```games/add-games```
 ### Add Game Page
 This page displays a form that allows a logged in user to add a game that is not already part of our database.
-* ```POST /add-games```
-* ```GET /add-games```
+* ```POST games/add-games```
+* ```GET games/add-games```
 
 # ```/games/:id```
 ### Specific Game Page
-This page displays a game and allows a logged in user to specific if they have/want to/haven't played this game, add it to their gameshelf, and write a review.
+This page displays a game and allows a logged in user to specify if they have played/want to play this game, add it to one of their gameshelves, and write a review.
 * ```GET /games/:id```
-* ```DELETE /games/:id/review/:id```
-* ```PUT /games/:id/review/:id```
+* ```POST /games/:id```
+* ```POST user/:id/gamshelves/:id```
 * ```POST /game-to-gameshelves```
 
 # ```/games/:id/add-review```
