@@ -10,9 +10,9 @@
 # 2. Hosting on Heroku
 
 # 3. Games 
-* Logged in users can create and update games
+* Logged in users can create games
 * All users can view games
-* Each game has a display page (tbd)
+* Each game has a display page with the name, release date, available platforms, and reviews left by users.
 
 # 4. Gameshelf 
 * Logged in users can create, edit, delete a gameshelf
