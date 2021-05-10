@@ -32,6 +32,7 @@
 | name          | string        | not null, unique  |
 
 ## GameToPlatforms
+
 | Column name   |   data type   |    details        |
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
@@ -73,5 +74,11 @@
 * ```gameshelfId``` references ```gameshelves``` table
 * ```gameId``` references ```games``` table
 
+## Statuses
 
+| Column name   |   data type   |    details        |
+|:-------------:|:-------------:|:-----------------:|
+|       id      | int           | PK, not null      |
+|    userId     | int           | not null, FK      |
+| gameId        | int           | not null, FK      |
 
