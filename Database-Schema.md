@@ -81,4 +81,4 @@
 |       id      | int           | PK, not null      |
 |    userId     | int           | not null, FK      |
 | gameId        | int           | not null, FK      |
-
+| status        | string        | not null          |
