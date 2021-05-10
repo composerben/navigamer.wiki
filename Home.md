@@ -1,4 +1,4 @@
-# Welcome to the navigamer wiki! Planning for the week to be done here!
+# Welcome to the Navigamer wiki! 
 
 * Feature List: https://github.com/composerben/navigamer/wiki/MVP-Feature-List
 * User Stories: https://github.com/composerben/navigamer/wiki/User-Stories
